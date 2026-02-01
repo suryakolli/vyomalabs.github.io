@@ -1,0 +1,350 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>VyomaLabs - Building the Future of Human-AI Collaboration</title>
+      <style>
+          * {
+              margin: 0;
+              padding: 0;
+              box-sizing: border-box;
+          }
+
+          body {
+              font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+              line-height: 1.6;
+              color: #333;
+              background: #f9fafb;
+          }
+
+          .container {
+              max-width: 900px;
+              margin: 0 auto;
+              padding: 0 24px;
+          }
+
+          /* Header */
+          header {
+              background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+              color: white;
+              padding: 80px 0;
+              text-align: center;
+          }
+
+          .logo {
+              font-size: 48px;
+              font-weight: 700;
+              margin-bottom: 16px;
+          }
+
+          .tagline {
+              font-size: 20px;
+              opacity: 0.9;
+              max-width: 600px;
+              margin: 0 auto;
+          }
+
+          /* Sections */
+          section {
+              padding: 60px 0;
+          }
+
+          section:nth-child(even) {
+              background: white;
+          }
+
+          h2 {
+              font-size: 28px;
+              color: #111827;
+              margin-bottom: 24px;
+              text-align: center;
+          }
+
+          p {
+              color: #4b5563;
+              margin-bottom: 16px;
+          }
+
+          /* Mission */
+          .mission-text {
+              font-size: 18px;
+              text-align: center;
+              max-width: 700px;
+              margin: 0 auto;
+              color: #374151;
+          }
+
+          /* Products */
+          .product-card {
+              background: white;
+              border-radius: 16px;
+              padding: 32px;
+              box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+              border: 1px solid #e5e7eb;
+          }
+
+          .product-card h3 {
+              font-size: 24px;
+              color: #4f46e5;
+              margin-bottom: 12px;
+          }
+
+          .product-card .badge {
+              display: inline-block;
+              background: #e0e7ff;
+              color: #4f46e5;
+              padding: 4px 12px;
+              border-radius: 20px;
+              font-size: 12px;
+              font-weight: 600;
+              margin-bottom: 16px;
+          }
+
+          /* Contact */
+          .contact-grid {
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+              gap: 24px;
+              margin-top: 32px;
+          }
+
+          .contact-item {
+              text-align: center;
+              padding: 24px;
+              background: #f3f4f6;
+              border-radius: 12px;
+          }
+
+          .contact-item h4 {
+              color: #111827;
+              margin-bottom: 8px;
+          }
+
+          .contact-item a {
+              color: #4f46e5;
+              text-decoration: none;
+          }
+
+          .contact-item a:hover {
+              text-decoration: underline;
+          }
+
+          /* Privacy Policy */
+          .privacy-section {
+              background: white;
+          }
+
+          .privacy-content {
+              max-width: 800px;
+              margin: 0 auto;
+          }
+
+          .privacy-content h3 {
+              font-size: 18px;
+              color: #111827;
+              margin: 32px 0 12px 0;
+          }
+
+          .privacy-content h3:first-child {
+              margin-top: 0;
+          }
+
+          .privacy-content ul {
+              margin-left: 24px;
+              color: #4b5563;
+          }
+
+          .privacy-content li {
+              margin-bottom: 8px;
+          }
+
+          /* Footer */
+          footer {
+              background: #111827;
+              color: white;
+              text-align: center;
+              padding: 32px;
+          }
+
+          footer p {
+              color: #9ca3af;
+              margin: 0;
+          }
+
+          /* Nav Links */
+          nav {
+              background: white;
+              padding: 16px 0;
+              border-bottom: 1px solid #e5e7eb;
+              position: sticky;
+              top: 0;
+              z-index: 100;
+          }
+
+          nav .container {
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+          }
+
+          nav .brand {
+              font-weight: 700;
+              font-size: 20px;
+              color: #4f46e5;
+              text-decoration: none;
+          }
+
+          nav .links a {
+              color: #4b5563;
+              text-decoration: none;
+              margin-left: 24px;
+              font-size: 14px;
+          }
+
+          nav .links a:hover {
+              color: #4f46e5;
+          }
+
+          @media (max-width: 600px) {
+              .logo { font-size: 36px; }
+              header { padding: 60px 0; }
+              section { padding: 40px 0; }
+              nav .links a { margin-left: 16px; font-size: 12px; }
+          }
+      </style>
+  </head>
+  <body>
+      <nav>
+          <div class="container">
+              <a href="#" class="brand">VyomaLabs</a>
+              <div class="links">
+                  <a href="#mission">Mission</a>
+                  <a href="#products">Products</a>
+                  <a href="#contact">Contact</a>
+                  <a href="#privacy">Privacy</a>
+              </div>
+          </div>
+      </nav>
+
+      <header>
+          <div class="container">
+              <div class="logo">VyomaLabs</div>
+              <p class="tagline">Building the future of human-AI collaboration. Secure, transparent, and always human-in-the-loop.</p>
+          </div>
+      </header>
+
+      <section id="mission">
+          <div class="container">
+              <h2>Our Mission</h2>
+              <p class="mission-text">
+                  At VyomaLabs, we build futuristic applications for the agentic era. As AI agents become more capable and autonomous, we believe humans must remain in control.
+  Our products ensure security, transparency, and meaningful human oversight of AI actions—empowering you to harness AI's potential while staying in the driver's seat.
+              </p>
+          </div>
+      </section>
+
+      <section id="products">
+          <div class="container">
+              <h2>Our Products</h2>
+              <div class="product-card">
+                  <span class="badge">Android App</span>
+                  <h3>SignOff</h3>
+                  <p>
+                      SignOff puts you in control of your AI agents. Receive instant notifications when AI assistants need permission for sensitive actions—like sending emails,
+  making payments, or modifying data. Review the details and approve or deny with a single tap.
+                  </p>
+                  <p>
+                      <strong>Key Features:</strong> Real-time push notifications, one-tap approvals, complete audit history, multi-agent support, and configurable request
+  expiration.
+                  </p>
+              </div>
+          </div>
+      </section>
+
+      <section id="contact">
+          <div class="container">
+              <h2>Contact Us</h2>
+              <p style="text-align: center;">We'd love to hear from you. Reach out for inquiries, support, or partnership opportunities.</p>
+              <div class="contact-grid">
+                  <div class="contact-item">
+                      <h4>General Inquiries</h4>
+                      <a href="mailto:vyomalabs.apps@gmail.com">vyomalabs.apps@gmail.com</a>
+                  </div>
+                  <div class="contact-item">
+                      <h4>Support</h4>
+                      <a href="mailto:vyomalabs.support@gmail.com">vyomalabs.support@gmail.com</a>
+                  </div>
+              </div>
+          </div>
+      </section>
+
+      <section id="privacy" class="privacy-section">
+          <div class="container">
+              <h2>Privacy Policy</h2>
+              <div class="privacy-content">
+                  <p><strong>Last updated:</strong> February 1, 2026</p>
+
+                  <h3>Introduction</h3>
+                  <p>VyomaLabs ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information
+  when you use our mobile applications and services.</p>
+
+                  <h3>Information We Collect</h3>
+                  <p><strong>Information You Provide:</strong></p>
+                  <ul>
+                      <li>Google Account Information: When you sign in with Google, we receive your name, email address, and profile picture.</li>
+                      <li>User Preferences: Settings you configure within our apps, such as notification preferences.</li>
+                  </ul>
+                  <p><strong>Information Collected Automatically:</strong></p>
+                  <ul>
+                      <li>Device Information: Device type, operating system, and unique device identifiers for push notifications.</li>
+                      <li>Usage Data: App usage patterns and feature interactions to improve our services.</li>
+                  </ul>
+
+                  <h3>How We Use Your Information</h3>
+                  <ul>
+                      <li>Authenticate your identity and provide access to our apps</li>
+                      <li>Send push notifications for approval requests and important updates</li>
+                      <li>Maintain your request history and preferences</li>
+                      <li>Improve and optimize our services</li>
+                  </ul>
+
+                  <h3>Data Storage & Security</h3>
+                  <p>Your data is stored securely using Google Firebase services with industry-standard encryption. Data is protected both in transit (HTTPS/TLS) and at rest. We
+  implement appropriate technical and organizational measures to safeguard your personal information.</p>
+
+                  <h3>Third-Party Services</h3>
+                  <p>We use the following third-party services:</p>
+                  <ul>
+                      <li>Google Sign-In for authentication (<a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>)</li>
+                      <li>Firebase for backend services (<a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy</a>)</li>
+                  </ul>
+
+                  <h3>Data Sharing</h3>
+                  <p>We do <strong>not</strong> sell, trade, or rent your personal information to third parties. We may share information only to comply with legal obligations or
+  protect user safety.</p>
+
+                  <h3>Your Rights</h3>
+                  <p>You have the right to access, correct, or delete your personal data. To exercise these rights, contact us at <a
+  href="mailto:vyomalabs.support@gmail.com">vyomalabs.support@gmail.com</a>.</p>
+
+                  <h3>Children's Privacy</h3>
+                  <p>Our services are not intended for children under 13 years of age. We do not knowingly collect personal information from children under 13.</p>
+
+                  <h3>Changes to This Policy</h3>
+                  <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated revision date.</p>
+
+                  <h3>Contact Us</h3>
+                  <p>If you have questions about this Privacy Policy, please contact us at:<br>
+                  <a href="mailto:vyomalabs.support@gmail.com">vyomalabs.support@gmail.com</a></p>
+              </div>
+          </div>
+      </section>
+
+      <footer>
+          <div class="container">
+              <p>&copy; 2026 VyomaLabs. All rights reserved.</p>
+          </div>
+      </footer>
+  </body>
+  </html>
